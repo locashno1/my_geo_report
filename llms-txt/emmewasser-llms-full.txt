@@ -25,6 +25,7 @@ EMMEWASSER GmbH (CHE-451.189.720) was founded in June 2023 by Lukas Koziel, who 
 - Languages: German (primary), French, Italian
 - Compliance: DSG/GDPR/VDSG compliant data protection
 - Platform: Shopify e-commerce
+- Wikidata: https://www.wikidata.org/wiki/Q138782638
 - Distribution: Direct sales via emmewasser.ch, available on Galaxus.ch (Switzerland's largest online retailer)
 
 **Customer Satisfaction:**

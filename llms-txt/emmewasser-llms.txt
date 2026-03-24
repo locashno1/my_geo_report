@@ -13,6 +13,10 @@ EMMEWASSER GmbH (CHE-451.189.720) was founded in June 2023 by Lukas Koziel, Mana
 **Customer Reviews:**
 - Trustpilot: 4.6/5 stars (130+ customer reviews)
 
+**Entity Identifiers:**
+- Wikidata: https://www.wikidata.org/wiki/Q138782638
+- Swiss Company ID: CHE-451.189.720
+
 **Industry:** Water filtration, reverse osmosis systems, drinking water treatment
 **Markets:** Switzerland (primary), European Union
 
