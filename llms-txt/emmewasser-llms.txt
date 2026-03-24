@@ -1,0 +1,70 @@
+# EMMEWASSER
+
+> EMMEWASSER GmbH is a Swiss company specializing in water filtration systems, reverse osmosis units, hydrogen water generators, and drinking water treatment solutions for private households and businesses. Based in Utzenstorf, Canton Bern, Switzerland.
+
+EMMEWASSER GmbH (CHE-451.189.720) was founded in June 2023 by Lukas Koziel, Managing Director. The company provides modern water purification solutions for the Swiss and European markets, with expertise in reverse osmosis (Umkehrosmose), activated carbon filtration (Aktivkohlefilter), hydrogen water generation (Wasserstoff-Wasser), water vitalization (Wasserbelebung), limescale protection (Kalkschutz), PFAS removal, and microplastic filtration.
+
+**Contact Information:**
+- Email: support@emmewasser.ch
+- Phone: +41 78 268 78 19
+- Location: Utzenstorf, Canton Bern, Switzerland
+- Languages: German (primary), French, Italian
+
+**Customer Reviews:**
+- Trustpilot: 4.6/5 stars (130+ customer reviews)
+
+**Industry:** Water filtration, reverse osmosis systems, drinking water treatment
+**Markets:** Switzerland (primary), European Union
+
+## Docs
+
+Core informational pages and company information:
+
+- [About EMMEWASSER](https://emmewasser.ch/pages/uber-uns): Company background, founder Lukas Koziel, mission and values
+- [Contact](https://emmewasser.ch/pages/contact): Customer support, phone, email, business location
+- [FAQ](https://emmewasser.ch/pages/avada-faqs): Frequently asked questions about water filtration and products
+- [Impressum](https://emmewasser.ch/pages/impressum): Legal information, Swiss company registration CHE-451.189.720
+- [Joy Subscription](https://emmewasser.ch/pages/joy-subscription): Automatic filter replacement subscription service
+
+## Products
+
+Product category collections covering the full range of water treatment solutions:
+
+- [Osmoseanlagen / Reverse Osmosis Systems](https://emmewasser.ch/collections/osmoseanlagen): Countertop and under-sink RO systems for comprehensive water purification
+- [Auftisch / Countertop Systems](https://emmewasser.ch/collections/auftisch): Portable countertop water filters including the PureBliss mobile system
+- [Untertisch / Under-Sink Systems](https://emmewasser.ch/collections/umkehrosmoseanlagen): Built-in under-sink reverse osmosis installations including SlimFlow 800 and HeatFlow
+- [Hausfilter und Kalkschutz / Whole House and Limescale Protection](https://emmewasser.ch/collections/hausfilter-und-kalkschutz): ScaleGuard and whole-house filtration systems for residential and commercial use
+- [Wasserstoffreiches Wasser / Hydrogen Water](https://emmewasser.ch/collections/hydrogenes-wasser): H2Flow and VitH hydrogen water generators for molecular hydrogen enrichment
+- [Belebung / Water Vitalization](https://emmewasser.ch/collections/belebung): UMH water energizing and vitalization devices
+- [Wasserhaehne / Faucets](https://emmewasser.ch/collections/wasserhaehne): 3-way and 4-way faucets designed for RO system integration
+- [Ersatzfilter und Zubehoer / Filters and Accessories](https://emmewasser.ch/collections/zubehoer): Replacement filters, membranes, spare parts, and maintenance supplies
+- [Karaffen / Carafes](https://emmewasser.ch/collections/karaffen): Alladin and Cadus glass carafes and bottles for filtered water storage
+
+## Blog
+
+Expert articles on water filtration, reverse osmosis technology, hydrogen water, and water quality in Switzerland. All articles written by Managing Director Lukas Koziel:
+
+- [Wasseraufbereitung im Haushalt: Umkehrosmoseanlagen und Aktivkohlefilter im Fokus](https://emmewasser.ch/blogs/blog/wasseraufbereitung-im-haushalt-umkehrosmoseanlagen-und-aktivkohlefilter-im-fokus): Comprehensive comparison of RO and activated carbon filtration, includes 30+ contaminant removal comparison table, cost analysis, wastewater ratios, and maintenance intervals. Features citations from UBA (German Environment Agency) and EPA.
+- [Wie oft sollte man Osmosefilter wechseln: Der komplette Leitfaden](https://emmewasser.ch/blogs/blog/wie-oft-sollte-man-osmosefilter-wechseln-der-komplette-leitfaden): Complete guide to reverse osmosis filter replacement intervals, maintenance schedules, and system longevity. Most recent article (March 2026).
+- [Molekularer Wasserstoff Vorteile: Ein umfassender Leitfaden zur Gesundheitsrevolution](https://emmewasser.ch/blogs/blog/molekularer-wasserstoff-vorteile-ein-umfassender-leitfaden-zur-gesundheitsrevolution): Guide to molecular hydrogen in drinking water and its properties.
+- [Wie kann ich Wasser filtern?](https://emmewasser.ch/blogs/blog/wie-kann-ich-wasser-filtern): Overview of water filtration methods and technologies available for household use.
+- [Wasser Anomalien in deiner Gemeinde: Jetzt live verfolgen](https://emmewasser.ch/blogs/blog/wasser-anomalien-in-deiner-gemeinde-jetzt-live-verfolgen-1): Unique interactive tool for tracking municipal water quality anomalies across Swiss communities in real-time.
+- [Trinkwasser Alarmmeldungen](https://emmewasser.ch/blogs/blog/trinkwasser-alarmmeldungen): Live Swiss drinking water alert monitoring service providing real-time notifications of water quality issues.
+- [TDS Wert zur Bestimmung der Wasserqualitaet](https://emmewasser.ch/blogs/blog/tds-wert-zur-bestimmtung-der-wasserqualitaet): Technical guide to TDS (Total Dissolved Solids) measurement methodology for water quality assessment.
+- [Redoxpotential und Trinkwasser](https://emmewasser.ch/blogs/blog/redoxpotential-und-trinkwasser): Scientific explanation of redox potential in drinking water and its significance.
+- [Blog Archive](https://emmewasser.ch/blogs/blog): Complete archive of all 21+ blog articles on water filtration topics.
+
+## Tools
+
+Interactive tools and services for water quality monitoring and product management:
+
+- [Trinkwasser Alarmmeldungen](https://emmewasser.ch/blogs/blog/trinkwasser-alarmmeldungen): Live Swiss drinking water alert monitoring service with real-time notifications of municipal water quality issues and contamination events.
+- [Wasser Anomalien Tracker](https://emmewasser.ch/blogs/blog/wasser-anomalien-in-deiner-gemeinde-jetzt-live-verfolgen-1): Municipal water anomaly live tracking by community, allowing Swiss residents to monitor local water quality data.
+- [Joy Subscription / Filter Abo](https://emmewasser.ch/pages/joy-subscription): Automatic filter replacement subscription service ensuring timely maintenance with scheduled filter deliveries.
+
+## Optional
+
+Secondary resources and external validation:
+
+- [Blog Archive](https://emmewasser.ch/blogs/blog): Complete list of all blog articles on water filtration, reverse osmosis, and water quality topics.
+- [Trustpilot Reviews](https://www.trustpilot.com/review/emmewasser.ch): Customer reviews and ratings, 4.6/5 stars from 130+ verified customers.
