@@ -1,0 +1,154 @@
+{
+    "url": "https://hpreiss.de/",
+    "brand_name": "H.Preiss International",
+    "date": "2026-04-02",
+    "geo_score": 35,
+    "scores": {
+        "ai_citability": 28,
+        "brand_authority": 38,
+        "content_eeat": 38,
+        "technical": 58,
+        "schema": 28,
+        "platform_optimization": 34
+    },
+    "platforms": {
+        "Google AI Overviews": 38,
+        "ChatGPT": 32,
+        "Perplexity": 28,
+        "Gemini": 41,
+        "Bing Copilot": 29
+    },
+    "executive_summary": "H.Preiss International is a 30+ year German water filtration company with genuine industry experience, 108 Google reviews (4.6/5), and an active customer base. However, the website scores only 35/100 for AI search readiness -- severely underoptimized for AI-powered search engines like ChatGPT, Perplexity, and Google AI Overviews. The most critical issues are: (1) a stale sitemap with ALL dates frozen at 2018, sending 'abandoned site' signals to every crawler; (2) zero entity presence on Wikipedia/Wikidata, making the brand unrecognizable to AI models; (3) complete absence of Product and FAQ schema on product and FAQ pages; (4) wrong language declared (en-US instead of de-DE) across all structured data; and (5) no llms.txt file. The site has a strong foundation -- open crawler access, real customer testimonials, extensive product range -- but needs fundamental GEO infrastructure before AI systems can discover, understand, and cite its content. With targeted fixes, the score could reach 57-62 within 30 days.",
+    "findings": [
+        {
+            "severity": "critical",
+            "title": "Stale XML Sitemap -- ALL dates frozen at 2018-08-30",
+            "description": "The legacy /sitemap.xml has every URL stamped with lastmod 2018-08-30 (8 years old). This signals to ALL crawlers that no content has been updated since 2018. A current Rank Math sitemap exists at /sitemap_index.xml but is not referenced in robots.txt."
+        },
+        {
+            "severity": "critical",
+            "title": "inLanguage set to 'en-US' on ALL schema blocks",
+            "description": "Every JSON-LD schema entity declares 'en-US' instead of 'de-DE'. The entire site is German. This misconfiguration in Rank Math misleads all AI models and search engines about the content language on every single page."
+        },
+        {
+            "severity": "critical",
+            "title": "No Wikipedia/Wikidata Entity",
+            "description": "H.Preiss International has no Wikipedia article and no Wikidata entry. This is the most important entity signal for AI systems. Without it, the brand is unrecognizable as a distinct entity by ChatGPT, Perplexity, Gemini, and Bing Copilot."
+        },
+        {
+            "severity": "critical",
+            "title": "Zero Product Schema on All Product Pages",
+            "description": "Not a single product page (artesia24, aquattro24, bluespring24, etc.) has Product, Offer, or AggregateRating schema. Product information is completely invisible to AI systems in structured format. 20+ product pages affected."
+        },
+        {
+            "severity": "critical",
+            "title": "No llms.txt File",
+            "description": "Neither /llms.txt nor /.well-known/llms.txt exists. No structured guide for AI systems to understand the business, products, or content hierarchy. Both locations return the homepage (soft 404)."
+        },
+        {
+            "severity": "high",
+            "title": "Incomplete LocalBusiness Schema",
+            "description": "LocalBusiness schema is missing PostalAddress, telephone, GeoCoordinates, sameAs, and description -- despite all data being available on the Impressum page (Wasserallee 1-3, 91472 Ipsheim). Cannot generate local rich results."
+        },
+        {
+            "severity": "high",
+            "title": "Zero sameAs Entity Links in Schema",
+            "description": "Organization schema has no sameAs links to any external platform (LinkedIn, Facebook, Instagram, Wikidata). AI models cannot connect the brand to any external knowledge base or social profile."
+        },
+        {
+            "severity": "high",
+            "title": "No FAQPage Schema Despite 69 FAQ Items",
+            "description": "The CMS contains 69 FAQ items (Avada post type) but no FAQPage schema exists. Individual FAQ items at /faq-items/[slug]/ are not aggregated or structured for machine reading."
+        },
+        {
+            "severity": "high",
+            "title": "Article Schema Misused on All Page Types",
+            "description": "Article schema appears on homepage, product pages, contact, and service pages -- not just blog posts. This dilutes semantic accuracy and confuses AI models about page purpose."
+        },
+        {
+            "severity": "high",
+            "title": "Author Credentials Completely Missing",
+            "description": "Authors 'Daniel' (empty profile page), 'Sybille Preiss', and 'Tamas' have no credentials, job titles, bios, or expertise areas listed. Person schemas lack sameAs, jobTitle, and knowsAbout properties."
+        },
+        {
+            "severity": "high",
+            "title": "Zero Source Citations on Entire Site",
+            "description": "Not a single external citation to studies, standards, or authoritative sources anywhere on the site. Health claims (hydrogen water, E-Smog protection) lack medical disclaimers on marketing pages."
+        },
+        {
+            "severity": "medium",
+            "title": "Entity Fragmentation Across 6+ Domains",
+            "description": "Brand signals scattered across hpreiss.de, trink-was-reines.de, trinkwasser-info.at, wasser-shopping.de, aqua-spin.com, bluespring24.com with no schema cross-referencing between domains."
+        },
+        {
+            "severity": "medium",
+            "title": "Massive Inline CSS (~200KB+) in Page Head",
+            "description": "Avada theme inlines enormous CSS including 8+ unused icon font families (wedding, fitness, Marketing-Bold). All use font-display:block causing invisible text for up to 3 seconds. Significant LCP/performance risk."
+        },
+        {
+            "severity": "medium",
+            "title": "Zero Reddit and Review Platform Presence",
+            "description": "No Reddit mentions, no Trustpilot profile, no ProvenExpert profile despite 108 Google reviews (4.6 stars). Critical gap for Perplexity AI and community validation signals."
+        },
+        {
+            "severity": "medium",
+            "title": "WordPress REST API Fully Exposed",
+            "description": "The /wp-json/ endpoint reveals complete technology stack, user IDs, plugin list (Rank Math, Fluent Forms, Contact Form 7), and form configurations without authentication."
+        },
+        {
+            "severity": "low",
+            "title": "Missing Security Headers",
+            "description": "No HSTS, CSP, X-Frame-Options, X-Content-Type-Options, Referrer-Policy, or Permissions-Policy headers configured. Only HTTPS is in place."
+        },
+        {
+            "severity": "low",
+            "title": "YMYL-Adjacent Content Mixing Science and Pseudoscience",
+            "description": "Legitimate water filtration technology presented alongside pseudoscientific products (water 'activation', E-Smog 'harmonization'). Masaru Emoto (discredited) cited on educational page. GREEN DROP Award is self-created."
+        }
+    ],
+    "quick_wins": [
+        "Add 'Sitemap: https://hpreiss.de/sitemap_index.xml' to robots.txt (5 min)",
+        "Delete or 301-redirect the stale /sitemap.xml with 2018 dates (10 min)",
+        "Fix inLanguage from 'en-US' to 'de-DE' in Rank Math schema settings (5 min)",
+        "Add sameAs array to Organization schema: LinkedIn, Facebook, Instagram, Crunchbase (30 min)",
+        "Deploy llms.txt file with company, products, and key pages overview (1-2 hours)"
+    ],
+    "medium_term": [
+        "Add Product schema (JSON-LD) to top 5 product pages with name, description, brand, offers",
+        "Add FAQPage schema to /wasser-wissen/ with existing FAQ content aggregated",
+        "Add BreadcrumbList schema to all interior pages for navigation hierarchy",
+        "Create Wikidata entry for H.Preiss International with founding date, founder, location, industry",
+        "Add complete PostalAddress and telephone to LocalBusiness schema from Impressum data",
+        "Create detailed author bio pages with credentials for Daniel, Sybille Preiss, Tamas",
+        "Add source citations to educational content (Umweltbundesamt, WHO, Trinkwasserverordnung)",
+        "Set up Trustpilot and ProvenExpert profiles and begin collecting reviews",
+        "Implement IndexNow protocol for Bing crawler discovery",
+        "Remove Article schema from non-article pages, restrict to blog posts only"
+    ],
+    "strategic": [
+        "Pursue Wikipedia article using BVMID award, 30+ year history, and independent third-party sources",
+        "Commission independent lab tests comparing input vs. H.Preiss-filtered water with published results",
+        "Obtain third-party certifications (NSF/ANSI 58 for RO, DVGW, TUV) and display prominently",
+        "Build YouTube channel with product demos, installation guides, and water quality content",
+        "Develop Reddit presence in German water quality subreddits with authentic expert participation",
+        "Reduce inline CSS payload and move to external stylesheets, remove 8+ unused icon font families",
+        "Consolidate entity signals across 6 domains with cross-referencing Organization schema",
+        "Expand Wasser & Wissen into comprehensive content hub (2000+ words, cited sources)",
+        "Add consistent medical disclaimers to ALL pages with health claims, not just FAQ section",
+        "Build topical content hubs with pillar pages on Trinkwasserqualitaet and cluster pages per topic"
+    ],
+    "crawler_access": {
+        "GPTBot": {"platform": "ChatGPT/OpenAI", "status": "Allowed", "recommendation": "Keep allowed -- primary ChatGPT training and search crawler"},
+        "OAI-SearchBot": {"platform": "ChatGPT Search", "status": "Allowed", "recommendation": "Keep allowed -- ChatGPT web search results"},
+        "ChatGPT-User": {"platform": "ChatGPT Browsing", "status": "Allowed", "recommendation": "Keep allowed -- ChatGPT live browsing mode"},
+        "ClaudeBot": {"platform": "Claude/Anthropic", "status": "Allowed", "recommendation": "Keep allowed -- Claude AI search and training"},
+        "PerplexityBot": {"platform": "Perplexity AI", "status": "Allowed", "recommendation": "Keep allowed -- Perplexity search engine"},
+        "Google-Extended": {"platform": "Google Gemini", "status": "Allowed", "recommendation": "Keep allowed -- Gemini AI training data"},
+        "Amazonbot": {"platform": "Amazon/Alexa", "status": "Allowed", "recommendation": "Keep allowed -- Alexa AI answers"},
+        "Bytespider": {"platform": "ByteDance/TikTok", "status": "Allowed", "recommendation": "Consider blocking -- minimal value for DACH market"},
+        "CCBot": {"platform": "Common Crawl", "status": "Allowed", "recommendation": "Keep allowed -- feeds many AI training datasets"},
+        "Applebot-Extended": {"platform": "Apple Intelligence", "status": "Allowed", "recommendation": "Keep allowed -- Apple AI features"},
+        "FacebookBot": {"platform": "Meta AI", "status": "Allowed", "recommendation": "Keep allowed -- Meta AI search features"},
+        "Cohere-ai": {"platform": "Cohere Models", "status": "Allowed", "recommendation": "Keep allowed -- enterprise AI applications"}
+    }
+}

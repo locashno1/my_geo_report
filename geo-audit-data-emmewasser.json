@@ -1,0 +1,156 @@
+{
+    "url": "https://emmewasser.ch/",
+    "brand_name": "EMMEWASSER",
+    "date": "2026-03-24",
+    "geo_score": 43,
+    "scores": {
+        "ai_citability": 52,
+        "brand_authority": 22,
+        "content_eeat": 44,
+        "technical": 68,
+        "schema": 29,
+        "platform_optimization": 39
+    },
+    "platforms": {
+        "Google AI Overviews": 42,
+        "ChatGPT": 38,
+        "Perplexity": 32,
+        "Gemini": 37,
+        "Bing Copilot": 44
+    },
+    "executive_summary": "EMMEWASSER has a functional e-commerce site on Shopify with a growing content library (21+ blog posts) and strong Trustpilot reviews (4.6/5, ~130+ reviews), but is significantly underperforming in AI visibility with an overall GEO Score of 43/100. The site's biggest strengths are its open AI crawler access (no blocks) and decent blog content with external source citations. However, critical gaps in schema markup (brand.name set to Shopify default \"Mein Shop\" on all 139 products), missing llms.txt, thin author E-E-A-T signals, and limited brand presence on authority platforms severely limit EMMEWASSER's ability to be cited by AI systems. The FAQ page renders entirely via JavaScript, making it invisible to all AI crawlers. Additionally, the molecular hydrogen blog article makes 17 unqualified health claims without medical disclaimers \u2014 a serious YMYL compliance risk. Implementing the recommended quick wins could raise the score to approximately 60/100 within 30 days.",
+    "findings": [
+        {
+            "severity": "critical",
+            "title": "YMYL Health Claims Without Medical Disclaimers",
+            "description": "The molecular hydrogen article makes 17 specific unqualified health claims about serious medical conditions (Alzheimer's, Parkinson's, cardiovascular disease) with NO medical disclaimer, NO conflict-of-interest disclosure, and references citing popular health blogs instead of peer-reviewed journals."
+        },
+        {
+            "severity": "critical",
+            "title": "Product Schema brand.name Set to \"Mein Shop\" (Shopify Default)",
+            "description": "Every product on the site (139 pages) tells search engines and AI systems the brand is \"Mein Shop\" instead of \"EMMEWASSER\". This is actively harmful for brand entity recognition across all AI platforms."
+        },
+        {
+            "severity": "critical",
+            "title": "FAQ Page Completely Invisible to AI Crawlers",
+            "description": "The Avada FAQs extension loads ALL FAQ content via JavaScript. The static HTML contains only an empty page shell. AI crawlers (GPTBot, ClaudeBot, PerplexityBot) see ZERO FAQ content."
+        },
+        {
+            "severity": "critical",
+            "title": "No llms.txt File",
+            "description": "No llms.txt file exists at /llms.txt or /.well-known/llms.txt. This emerging standard helps AI systems understand site structure and is increasingly used by ChatGPT, Perplexity, and other AI search systems."
+        },
+        {
+            "severity": "high",
+            "title": "Article Schema Has Empty Description Field",
+            "description": "The description field in Article schema is set to an empty string on ALL blog articles \u2014 a validation error that confuses AI parsers and prevents Google from generating Article rich results."
+        },
+        {
+            "severity": "high",
+            "title": "Author (Lukas Koziel) Has No E-E-A-T Schema",
+            "description": "Author Person schema contains only a name \u2014 no URL, sameAs, jobTitle, knowsAbout, worksFor, or image. AI models cannot verify author expertise, critical for YMYL health-related content."
+        },
+        {
+            "severity": "high",
+            "title": "No AggregateRating or Review Schema on Products",
+            "description": "Despite Judge.me being installed with ~130+ reviews and 4.6/5 rating, no AggregateRating or Review markup appears in the static HTML. Review data loads via JavaScript only."
+        },
+        {
+            "severity": "high",
+            "title": "Organization Schema Missing Critical Fields",
+            "description": "Organization schema lacks @id, contactPoint, address, founder, telephone, and email. Only 3 sameAs links (Instagram, TikTok, YouTube) \u2014 critically missing LinkedIn, Wikipedia/Wikidata, Facebook, Google Business Profile."
+        },
+        {
+            "severity": "high",
+            "title": "No LinkedIn Company Page",
+            "description": "No EMMEWASSER LinkedIn company page was found. LinkedIn is a primary authority signal for AI entity recognition, especially critical for Bing Copilot (Microsoft owns LinkedIn)."
+        },
+        {
+            "severity": "high",
+            "title": "Business Address Discrepancy",
+            "description": "Contact page lists \"Schlossstrasse 5, 3427 Utzenstorf\" while the privacy policy states \"Ahornweg 1, 3427 Utzenstorf.\" Two different addresses create trust confusion for users and AI entity resolution systems."
+        },
+        {
+            "severity": "high",
+            "title": "Homepage H1 Used for Logo, Collection Pages Missing H1",
+            "description": "Homepage H1 wraps the logo image (no keyword signal). 33 collection pages have NO H1 tag at all. AI crawlers see no primary keyword signal on key landing pages."
+        },
+        {
+            "severity": "medium",
+            "title": "No speakable Schema on Any Page",
+            "description": "No pages use the speakable property, which signals to AI assistants which content sections are suitable for voice readout and citation."
+        },
+        {
+            "severity": "medium",
+            "title": "Collection Pages Lack Category Content",
+            "description": "33 collection pages rely on product listings without educational category descriptions. These are missed opportunities for AI-citable content about water filtration topics."
+        },
+        {
+            "severity": "medium",
+            "title": "No Wikipedia or Wikidata Entity",
+            "description": "EMMEWASSER has no Wikipedia article or Wikidata entry. These are primary sources for AI knowledge graph construction and entity resolution."
+        },
+        {
+            "severity": "medium",
+            "title": "Blog Content Not Structured for AI Extraction",
+            "description": "Blog articles have good depth (2,500-3,000 words) but lack question-answer formatting, definition blocks, and comparison summaries that AI systems prefer to extract and cite."
+        },
+        {
+            "severity": "medium",
+            "title": "FR Version 4x Slower Than DE (1007ms vs 240ms TTFB)",
+            "description": "French homepage TTFB is 1007ms versus 240ms for German. This likely impacts Core Web Vitals for French-speaking Swiss users and may indicate a translation layer bottleneck."
+        },
+        {
+            "severity": "low",
+            "title": "25 Render-Blocking Scripts, Hero fetchpriority=\"low\"",
+            "description": "25 of 48 script tags lack async or defer, creating render-blocking. Hero image has fetchpriority=\"low\" instead of \"high\", actively hurting LCP."
+        },
+        {
+            "severity": "low",
+            "title": "Product URLs with \"-kopie\"/\"-copy\" Suffixes",
+            "description": "8+ product pages have URLs indicating duplicated products (e.g., -kopie-1). Poor URL hygiene signals to AI systems."
+        },
+        {
+            "severity": "low",
+            "title": "Viewport Prevents User Zoom (WCAG Violation)",
+            "description": "maximum-scale=1.0 in viewport meta prevents pinch-to-zoom \u2014 an accessibility violation (WCAG 1.4.4)."
+        }
+    ],
+    "quick_wins": [
+        "Fix brand.name \"Mein Shop\" to \"EMMEWASSER\" \u2014 Single setting change in Shopify Admin. Fixes brand entity on all 139 products instantly.",
+        "Add medical disclaimers to health content \u2014 Add standard disclaimer template to all blog articles making health claims.",
+        "Fix empty Article description \u2014 One line change in Liquid template: {{ article.excerpt_or_content | strip_html | truncate: 160 }}. Fixes all blog posts.",
+        "Create and deploy llms.txt file \u2014 Structured text file describing EMMEWASSER's business, products, and content. Upload to site root.",
+        "Create Wikidata entity for EMMEWASSER GmbH \u2014 1-2 hour task with highest cross-platform impact for entity recognition across ChatGPT, Gemini, Perplexity, and Bing Copilot."
+    ],
+    "medium_term": [
+        "Create EMMEWASSER LinkedIn company page \u2014 Critical for Bing Copilot and overall brand authority signals.",
+        "Claim and optimize Google Business Profile \u2014 Critical for Gemini and local search visibility.",
+        "Enrich Organization schema with @id, contactPoint, address, founder, email, and expanded sameAs links.",
+        "Create detailed author bio for Lukas Koziel with credentials, photo, LinkedIn, and enhanced Person schema.",
+        "Add FAQPage schema in static HTML (duplicate Avada FAQ content) \u2014 Makes FAQ content citable by AI.",
+        "Configure Judge.me to output server-side AggregateRating/Review schema on all product pages.",
+        "Reformat blog headings as questions and add definition blocks for AI extraction optimization.",
+        "Add 200-400 word expert category descriptions to top 5 collection pages.",
+        "Register in Bing Webmaster Tools and implement IndexNow protocol.",
+        "Replace popular health blog citations with PubMed-indexed studies in hydrogen article."
+    ],
+    "strategic": [
+        "Build Wikipedia/Wikidata entity presence through press coverage and third-party references for notability.",
+        "Reach out to comparison sites (vergleich.org, aquawissen.de) for product inclusion and reviews.",
+        "Begin YouTube educational content strategy \u2014 reuse blog topics as video scripts for Gemini visibility.",
+        "Start authentic participation in relevant Reddit/forum communities for Perplexity citation signals.",
+        "Develop comprehensive topical content clusters (target: 50+ articles) to establish authority in Swiss water filtration.",
+        "Add CollectionPage/ItemList and HowTo schemas to strengthen catalog and instructional content structure."
+    ],
+    "crawler_access": {
+        "GPTBot": {"platform": "ChatGPT", "status": "Allowed", "recommendation": "Keep allowed \u2014 correct stance for AI visibility"},
+        "ChatGPT-User": {"platform": "ChatGPT Search", "status": "Allowed", "recommendation": "Keep allowed"},
+        "OAI-SearchBot": {"platform": "OpenAI Search", "status": "Allowed", "recommendation": "Keep allowed"},
+        "ClaudeBot": {"platform": "Claude", "status": "Allowed", "recommendation": "Keep allowed"},
+        "PerplexityBot": {"platform": "Perplexity", "status": "Allowed", "recommendation": "Keep allowed"},
+        "Google-Extended": {"platform": "Gemini", "status": "Allowed", "recommendation": "Keep allowed"},
+        "Bytespider": {"platform": "TikTok/ByteDance", "status": "Allowed", "recommendation": "Keep allowed"},
+        "CCBot": {"platform": "Common Crawl", "status": "Allowed", "recommendation": "Keep allowed \u2014 feeds many AI training datasets"}
+    }
+}

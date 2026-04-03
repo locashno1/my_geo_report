@@ -389,6 +389,10 @@ Be conservative with estimates. State assumptions clearly. Never guarantee speci
 
 ---
 
+## Language
+
+Write the entire report in German (de-DE).
+
 ## Output
 
 Generate **GEO-CLIENT-REPORT.md** using the complete template above, filled with actual audit data. The report should be:

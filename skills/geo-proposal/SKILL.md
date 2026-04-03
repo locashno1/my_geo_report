@@ -323,6 +323,10 @@ are based on current industry best practices for Generative Engine Optimization.
 
 ---
 
+## Language
+
+Write the entire proposal in German (de-DE).
+
 ## Output
 
 1. Save proposal to `~/.geo-prospects/proposals/<domain>-proposal-<date>.md`

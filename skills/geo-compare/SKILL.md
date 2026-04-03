@@ -291,6 +291,10 @@ fresh audit that weren't visible before. Frame declines as "newly discovered opp
 
 ---
 
+## Language
+
+Write the entire report in German (de-DE).
+
 ## Output
 
 1. Save report to `~/.geo-prospects/reports/<domain>-monthly-<YYYY-MM>.md`
