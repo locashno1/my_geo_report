@@ -343,3 +343,15 @@ Base recommendation on GEO score:
 - Score 41-60 → Recommend **Standard** (structured monthly optimization)
 - Score 61-75 → Recommend **Basic** (maintenance + targeted improvements)
 - Score 76+ → Offer **Basic** or quarterly retainer check-in
+
+---
+
+## PDF Generation
+
+After generating the markdown proposal, offer to create a branded PDF:
+
+1. Run `/geo proposal-pdf` or invoke the PDF generator directly
+2. The PDF uses A4 format, German language, and digiboost branding
+3. Output: `~/.geo-prospects/proposals/<domain>-proposal-<date>.pdf`
+
+The PDF generation uses `scripts/generate_pdf_proposal.py` with the same data structure as the markdown proposal. This creates a polished, client-ready deliverable that can be sent directly to prospects.

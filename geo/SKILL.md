@@ -115,7 +115,7 @@ Adjust recommendations based on detected type. Local businesses need LocalBusine
 
 ---
 
-## Sub-Skills (10 Specialized Components)
+## Sub-Skills (13 Specialized Components)
 
 | # | Skill | Directory | Purpose |
 |---|-------|-----------|---------|
@@ -180,21 +180,32 @@ The `/geo report-pdf <url>` command generates a professional, branded PDF report
 1. Run the full audit or individual analyses first
 2. Collect all scores and findings into a JSON structure
 3. Execute the PDF generator: `python3 ~/.claude/skills/geo/scripts/generate_pdf_report.py data.json GEO-REPORT.pdf`
+4. Output is in German language, A4 page size, with digiboost logo on cover page
 
 ### What the PDF Includes
-- **Cover page** with GEO score gauge visualization
+- **Cover page** with GEO score gauge visualization and digiboost logo
 - **Score breakdown** with color-coded bar charts
 - **AI Platform Readiness** dashboard with horizontal bar chart
 - **Crawler Access** status table with color-coded Allow/Block
 - **Key Findings** categorized by severity (Critical/High/Medium/Low)
 - **Prioritized Action Plan** (Quick Wins, Medium-Term, Strategic)
 - **Methodology & Glossary** appendix
+- **German-language labels and score descriptions** (Ausgezeichnet, Gut, Verbesserungswuerdig, Kritisch)
+- **A4 page format** for European business standards
+- **digiboost branding** throughout
 
 ### Workflow
 1. First run `/geo audit <url>` to collect all data
 2. Then run `/geo report-pdf <url>` to generate the PDF
 3. The tool will compile audit data into JSON, then generate the PDF
 4. Output: `GEO-REPORT.pdf` in the current directory
+
+### Proposal PDF
+For client proposals, use `/geo proposal-pdf` after generating a proposal with `/geo proposal <domain>`. This workflow:
+1. Takes the edited proposal markdown from `~/.geo-prospects/proposals/`
+2. Generates a branded PDF using `scripts/generate_pdf_proposal.py`
+3. Outputs with A4 format, German language, and digiboost branding
+4. Result: `<domain>-proposal-<date>.pdf` ready to send to prospect
 
 ---
 

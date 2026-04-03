@@ -157,7 +157,10 @@ When extracting data from existing GEO markdown reports, look for these patterns
 ## Notes
 
 - If ReportLab is not installed, run: `pip install reportlab`
-- The PDF is designed for US Letter size (8.5" x 11")
-- Color palette: Navy primary (#1a1a2e), Blue accent (#0f3460), Coral highlight (#e94560), Green success (#00b894)
-- Each page has a header line, page numbers, "Confidential" watermark, and generation date
+- The PDF is designed for A4 page size (210mm x 297mm)
+- Color palette: Navy primary (#1a1a2e), Blue accent (#0f3460), Coral highlight (#e94560), Green success (#00b894) - digiboost brand colors
+- Each page has a header line, page numbers, "Vertraulich" watermark (German), and generation date
 - Score gauges use traffic-light colors: green (80+), blue (60-79), yellow (40-59), red (below 40)
+- **digiboost logo** on cover page
+- **German-language labels** for score tiers (Ausgezeichnet, Gut, Verbesserungswuerdig, Kritisch)
+- **All report text in German** for DACH market clients
