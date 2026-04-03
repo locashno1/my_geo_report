@@ -69,6 +69,10 @@ Open Claude Code and use these commands:
 | `/geo content <url>` | Content quality & E-E-A-T assessment |
 | `/geo report <url>` | Generate client-ready GEO report |
 | `/geo report-pdf` | Generate professional PDF report with charts & visualizations |
+| `/geo proposal <domain>` | Auto-generate client proposal from audit data with 3-tier pricing |
+| `/geo proposal-pdf` | Generate branded PDF from proposal markdown |
+| `/geo compare <domain>` | Monthly delta report showing score improvements |
+| `/geo prospect <cmd>` | CRM-lite prospect and sales pipeline management |
 
 ---
 
@@ -78,7 +82,7 @@ Open Claude Code and use these commands:
 geo-seo-claude/
 ├── geo/                          # Main skill orchestrator
 │   └── SKILL.md                  # Primary skill file with commands & routing
-├── skills/                       # 11 specialized sub-skills
+├── skills/                       # 14 specialized sub-skills
 │   ├── geo-audit/                # Full audit orchestration & scoring
 │   ├── geo-citability/           # AI citation readiness scoring
 │   ├── geo-crawlers/             # AI crawler access analysis
@@ -89,7 +93,10 @@ geo-seo-claude/
 │   ├── geo-technical/            # Technical SEO foundations
 │   ├── geo-content/              # Content quality & E-E-A-T
 │   ├── geo-report/               # Client-ready markdown report generation
-│   └── geo-report-pdf/           # Professional PDF report with charts
+│   ├── geo-report-pdf/           # Professional PDF report with charts
+│   ├── geo-proposal/             # Client proposal generation with tiered pricing
+│   ├── geo-compare/              # Monthly delta tracking and progress reports
+│   └── geo-prospect/             # CRM-lite prospect pipeline management
 ├── agents/                       # 5 parallel subagents
 │   ├── geo-ai-visibility.md      # GEO audit, citability, crawlers, brands
 │   ├── geo-platform-analysis.md  # Platform-specific optimization
@@ -101,7 +108,9 @@ geo-seo-claude/
 │   ├── citability_scorer.py      # AI citability scoring engine
 │   ├── brand_scanner.py          # Brand mention detection
 │   ├── llmstxt_generator.py      # llms.txt validation & generation
-│   └── generate_pdf_report.py    # PDF report generator (ReportLab)
+│   ├── generate_pdf_report.py    # PDF report generator (ReportLab, German/A4)
+│   ├── generate_pdf_proposal.py  # PDF proposal generator (German, A4, digiboost branding)
+│   └── crm_dashboard.py          # Prospect pipeline dashboard
 ├── schema/                       # JSON-LD templates
 │   ├── organization.json         # Organization schema (with sameAs)
 │   ├── local-business.json       # LocalBusiness schema
@@ -164,7 +173,16 @@ Only 11% of domains are cited by both ChatGPT and Google AI Overviews for the sa
 Generates the emerging llms.txt standard file that helps AI crawlers understand your site structure.
 
 ### Client-Ready Reports
-Generates professional GEO reports in markdown or PDF format. PDF reports include score gauges, bar charts, platform readiness visualizations, color-coded tables, and prioritized action plans — ready to deliver to clients.
+Generates professional GEO reports in markdown or PDF format. PDF reports are in German with A4 page format and digiboost branding. They include score gauges, bar charts, platform readiness visualizations, color-coded tables, and prioritized action plans — ready to deliver to clients.
+
+### Proposal Generation
+Auto-generates professional 3-tier proposals (Basic/Standard/Premium) directly from audit data. Includes executive summary, findings translated to business impact, ROI projections, timelines, and pricing. Output in both markdown and branded PDF format.
+
+### Monthly Delta Tracking
+Compares GEO audits over time to show client progress and prove ROI. The `/geo compare` command generates monthly reports highlighting score improvements, completed optimizations, and remaining work — essential for demonstrating value to retainer clients.
+
+### Prospect Pipeline
+CRM-lite management system designed for GEO agency workflow. Track prospects from initial contact through qualification, audit, proposal, and closing. Commands include add, qualify, update status, view pipeline, and track conversion metrics.
 
 ---
 
